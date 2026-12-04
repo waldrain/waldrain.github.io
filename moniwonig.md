@@ -5662,6 +5662,19 @@ Ist eine der Flammen leicht rötlich oder violett verfärbt? Dann hast du Wärme
 - OGN lichtschalter im buero flicken
 - OGN kuechenhahn dicht &ndash; not done, obsolete
 
+### done 2026-11-27
+
+- worked on new PVM using growatt microinverters
+- retrieved wood from huenerbergwald for novemberparty, several midsized dry but partially rotten pine tree trunks
+- buy new blade for Scheppach Wippsäge HS730, 700mm HW-Sägeblatt: eur 120 for 
+  [HW Kreissägeblatt Ø 700 x 30 x 4,5 x 3,2 mm / Z 42](https://shop.scheppach.com/HW-Kreissaegeblatt-Scheppach-OE-700-x-30-x-4-5-x-3-2-mm-42-Zaehne/13108001)
+- buy new stihl chainsaw motorsaegenkette 
+  [Oregon G62: 62 kettenglieder dimensionen abstand .325 zoll nutbreite 1.6mm schnittlaenge 38 cm](https://www.bauhaus.info/saegeketten/oregon-saegekette/p/16108061)
+  &ndash; the Oregin G62 chainsaw chain fits the Stihl blade that i bought as a replacement for the original one
+  &ndash; cbl replaced the Stihl blade with a new Oregon blade of a different size, and the G62 does not fit the Oregon blade
+- sawed the pine tree trunk wood for novemberparty using the chainsaw
+- todo: chop the thicker pine three rugel
+
 ### OGNW 2026
 
 Weiterfuehrung von [OGNW 2025](#ognw-2025):

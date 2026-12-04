@@ -2489,7 +2489,16 @@ Und noch ein Haus, das ganz ohne Heizung auskommt, mit einem sehr ausgetüftelte
 - [SRF Reportage](https://youtu.be/-DGjv5dkCqs) &ndash; In a report broadcast on Swiss TV on 22.05.2015, Dietmar Eberle explains the concept of the building 2226 functioning without technology (4 minutes)
 - [Bürohaus 2226](https://youtu.be/rNlzRwkouFw) (2:30)
 
-Oben geht es vor allem um den Energieverbrauch im Betrieb.
+In 2026 gibt es auch ein Haus 2226 in Frankreich:
+
+[Jakob Strømann-Andersen](https://lnkd.in/p/e_aT_drM) says:
+France just opened its first apartment building without a heating system or air conditioning. 
+It’s called Essentiel, and it’s in Lyon. 
+The building is designed to stay between 22 and 26°C year-round, using 60 cm of brick, triple glazing and automated vents.
+Well done, Astrid Lampl and Baumschlager Eberle:
+[What are '2226' buildings and why don't they require heating or AC?](https://www.euronews.com/2026/11/20/what-are-2226-buildings-and-why-dont-they-require-heating-or-ac)
+
+In den Beispielen oben geht es vor allem um den Energieverbrauch im Betrieb.
 
 Ein weiteres wichtiges Thema ist der Energieverbrauch in der Erstellung / Ressourcenschonung / CO2:
 
