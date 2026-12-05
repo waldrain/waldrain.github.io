@@ -9031,12 +9031,13 @@ Das hoert sich attraktiv an.
 Haette ich auch gerne in der Grooessenordnung.
 Vielleicht doch nochmal aufgreifen?
 
-### Bauüberhangserhebung Ende 2025
+### Bauüberhangserhebung Ende 2025 + 2026
 
-- [Fromular](https://www.statistik-bw.de/bauueberhang)
+- [Form](https://www.statistik-bw.de/bauueberhang)
 - Gemeindekennziffer 336050
 - Identifikationsnummer 0008091847
-- [Bestaetigung](/doc/2025-12-29_bauueberhangserhebung.pdf)
+- [Bestaetigung 2025](/doc/2025-12-29_bauueberhangserhebung.pdf)
+- [Bestaetigung 2026](/doc/2026-12-05_bauueberhangserhebung.pdf)
 
 ## The End
 
