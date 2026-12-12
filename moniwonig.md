@@ -5675,6 +5675,11 @@ Ist eine der Flammen leicht rötlich oder violett verfärbt? Dann hast du Wärme
 - sawed the pine tree trunk wood for novemberparty using the chainsaw
 - todo: chop the thicker pine three rugel
 
+### done 2026-12-12
+
+- pvm is up and running
+- hang up curtain in front of sauna window to protect birds from colliding with it
+
 ### OGNW 2026
 
 Weiterfuehrung von [OGNW 2025](#ognw-2025):
@@ -5827,6 +5832,16 @@ done:
   [bauhaus mietpark](https://bauhaus.boels.com/de-de/mieten/c/holzbearbeitung/f6656e18-c514-e811-a2bd-00155d14203f)
   &ndash; i borrowed one from schreinerei hugenschmidt
 - zimmer fussboden schleifen und wachsen
+- der Bosch Wandventilator Fan 1500 ist kaputt; 
+  wir bauen stattdessen einen Wallair Top-Air 100 ein;
+  anscheinend dasselbe modell wie [Air-Circle Wandventilator Top Air](https://www.bauhaus.info/kuechenventilatoren/air-circle-wandventilator-top-air/p/20324018)
+- not needed: install new zeitschaltuhr fuer badentlueftungsventilator
+  &ndash; new ventilator includes a timer, requires three wires: phase + switch + neutral
+- luefter stromanschluss phase = L = black + schalter = switch = green + null = N = white:
+  [37](/photo/2026-03-19_ognw/37_luefter_lsn.jpg),
+  [38](/photo/2026-03-19_ognw/38_luefter_bgw.jpg),
+  [39](/photo/2026-03-19_ognw/39_luefter_lbsgnw.jpg)
+
 
 <a name="ognw-todo"></a>
 
@@ -5834,7 +5849,6 @@ done:
 
 - badtuerschraenkchen: tuer befestigen
 - badtuerschraenkchen: rechte seite verkleiden 
-- install new zeitschaltuhr fuer badentlueftungsventilator
 - duschentlueftungsanschluss verkleiden und abdichten
 - kuechenzeile linke aussenseite verkleiden:
 - schuhregal zwischen holzpfosten und duschwand (glas), 30 cm lange schraege regalbretter oder stuetzen (z.b. rundholz)
