@@ -5675,10 +5675,11 @@ Ist eine der Flammen leicht rötlich oder violett verfärbt? Dann hast du Wärme
 - sawed the pine tree trunk wood for novemberparty using the chainsaw
 - todo: chop the thicker pine three rugel
 
-### done 2026-12-12
+### done 2026-12-14
 
 - pvm is up and running
 - hang up curtain in front of sauna window to protect birds from colliding with it
+- fix roof leaks over EGN balcony door &ndash; added sheet metal strips under window lintel drip edge
 
 ### OGNW 2026
 
