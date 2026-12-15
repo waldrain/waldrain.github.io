@@ -2688,6 +2688,12 @@ Andere Aspekte zur Heizung:
 
 ### Waermepumpe
 
+#### Kaltes Klima
+
+[No-defrost heat pump that can heat down to -35C](https://electrek.co/2026/12/10/this-new-no-defrost-heat-pump-can-heat-down-to-%E2%88%9231f-%E2%88%9235c/): Worksport AetherLux ZeroFrost 36K Ductless Multi-Split Heat Pump is a no-defrost heat pump. Worksport claims it’s the world’s first. It circulates a separate fluid through the outdoor heat exchanger to prevent frost from forming while the heat pump continues running. That system uses a 6 kW electric heating element when needed, and the unit can still run a conventional defrost cycle as a fail-safe. The ductless system can serve up to three indoor units. Terravis says it can heat at outdoor temperatures as low as -35C and still deliver about 65% of its rated heating capacity at -31C.
+
+#### H30
+
 Zwei eigene [Erfahrungen mit kleinen Waermepumpen](https://waldrain.github.io/moniwonig#waermepumpenerfahrungen) in
 einem alten Haus, Baujahr 1897:
 
