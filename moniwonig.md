@@ -5842,7 +5842,8 @@ done:
   [37](/photo/2026-03-19_ognw/37_luefter_lsn.jpg),
   [38](/photo/2026-03-19_ognw/38_luefter_bgw.jpg),
   [39](/photo/2026-03-19_ognw/39_luefter_lbsgnw.jpg)
-
+- ognw aussen steckdoesen strom anschliessen an
+  [Orno 3-Phasen Stromzähler OR-WE-520](https://files.orno.pl/support/ManualsUserPDF/ORNO/PL-EN-DE/OR-WE-513,516,517,520_manual%20PL_EN_DE.pdf): 2=L1 4=L2 6=L3 8=N
 
 <a name="ognw-todo"></a>
 
