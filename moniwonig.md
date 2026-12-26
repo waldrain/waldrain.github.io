@@ -5675,11 +5675,17 @@ Ist eine der Flammen leicht rötlich oder violett verfärbt? Dann hast du Wärme
 - sawed the pine tree trunk wood for novemberparty using the chainsaw
 - todo: chop the thicker pine three rugel
 
-### done 2026-12-14
+### done 2026-12-26
 
 - pvm is up and running
+- pvm electricity meter is in series with the ogn grid meter &ndash; it needs to be wired directly to the mains
 - hang up curtain in front of sauna window to protect birds from colliding with it
 - fix roof leaks over EGN balcony door &ndash; added sheet metal strips under window lintel drip edge
+- fix roof leaks around drainpipe over EGN balcony door &ndash; added rain protection around drainpipe &ndash; dach unter balkon dichten um loch um regenfallrohr drum herum
+- install cables from ognw meters through outside wall
+- ognw elektro aussen plugs + ventilator + kabel beschriften
+- ognw badentlueftung
+- north side washing machine arrangements: waschkueche wasserzaehler installieren fuer waschmaschine nord
 
 ### OGNW 2026
 
@@ -5842,8 +5848,11 @@ done:
   [37](/photo/2026-03-19_ognw/37_luefter_lsn.jpg),
   [38](/photo/2026-03-19_ognw/38_luefter_bgw.jpg),
   [39](/photo/2026-03-19_ognw/39_luefter_lbsgnw.jpg)
-- ognw aussen steckdoesen strom anschliessen an
+- ognw aussen elektro steckdosen 1-phase + 3-phase
+- drehstrom anschliessen an
   [Orno 3-Phasen Stromzähler OR-WE-520](https://files.orno.pl/support/ManualsUserPDF/ORNO/PL-EN-DE/OR-WE-513,516,517,520_manual%20PL_EN_DE.pdf): 2=L1 4=L2 6=L3 8=N
+- badentlueftungsventilator anschliessen und testen 
+- ognw elektro install cables through outside wall + aussen plugs + ventilator + kabel beschriften
 
 <a name="ognw-todo"></a>
 
@@ -5890,9 +5899,12 @@ kuechenhaengeschrankschiebetueren fuehrungsschienen oder alternative kugellager?
 
 ## todo
 
+- holz abdecken wld
+- lueti - ogn klingel wiederherstellen einrichten
 - DGN build a wall around the bathroom
 - insulate stairwell OG east-side door + wall under window + around door and window
-- rebuild the PVM system using a microinverter for the S and E panels
+- rebuild the PVM system using a microinverter for the vertical panels 
+- werkstatt in suedwestecke erweitern, abhang abstuetzen
 - waldrain aufraeumen weg + SW ecke + moebellager
 - waldrain aushubvolumenplanung und [terrassierung](#waldrain-terrace)
 - waldrain entwaesserung und regenwasserversickerung
